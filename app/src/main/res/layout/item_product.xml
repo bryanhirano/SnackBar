@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+
+    android:background="@color/background_alt">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:orientation="horizontal">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="260dp"
+        app:cardUseCompatPadding="true"
+        app:cardElevation="5dp"
+        app:cardCornerRadius="10dp"
+
+        android:layout_height="320dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+
+
+                <ImageView
+                    android:layout_width="100dp"
+                    android:id="@+id/product_image"
+                    android:layout_marginTop="20dp"
+                   android:layout_gravity="center_horizontal"
+                    android:src="@drawable/placeholder_product"
+                    android:layout_height="100dp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+
+                    android:layout_marginBottom="@dimen/back_button_margin"
+                    >
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Lays"
+                        android:textColor="@color/text_hint"
+                        android:textSize="18sp"
+                        android:layout_marginTop="10dp"
+                        android:textStyle="bold"
+                        android:id="@+id/product_name"
+                        android:layout_marginBottom="5dp"
+                        android:layout_gravity="center"
+                        />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="U$ 0.00"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="5dp"
+                        android:id="@+id/product_price"
+                        android:layout_gravity="center_horizontal"
+                        android:textColor="@color/text_hint"/>
+
+                    <TextView
+                        android:id="@+id/product_place"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="5dp"
+                        android:text="Cabinet"
+                        android:textColor="@color/text_hint"
+                        android:textSize="15sp" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:gravity="center"
+                        android:id="@+id/quantity_buttons"
+                        android:layout_marginTop="20dp"
+                        android:focusableInTouchMode="true"
+                        android:layout_gravity="center_horizontal|bottom"
+                        android:descendantFocusability="beforeDescendants"
+                        android:layout_height="match_parent"
+
+                        android:orientation="horizontal">
+
+
+                        <ImageButton
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:id="@+id/subtract_button"
+                            android:visibility="invisible"
+                            android:background="@drawable/ic_minus"
+                            ></ImageButton>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="34dp"
+                            android:layout_marginRight="34dp"
+                            android:text="0"
+                            android:id="@+id/product_quantity"
+                            android:textColor="@color/pink"
+                            android:textSize="20sp"></TextView>
+
+                        <ImageButton
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:id="@+id/add_button"
+                            android:background="@drawable/ic_plus"
+                            ></ImageButton>
+
+
+
+                    </LinearLayout>
+                </LinearLayout>
+
+
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</LinearLayout>

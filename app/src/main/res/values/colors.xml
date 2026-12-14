@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#3F51B5</color>
+    <color name="primary_dark">#983885</color>
+    <color name="accent">#2B71A3</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1E1E1E</color>
+    <color name="text_secondary">#999797</color>
+    <color name="text_hint">#8A000000</color>
+
+    <!-- Surfaces -->
+    <color name="background">#F1F1F1</color>
+    <color name="background_alt">#F2F2F2</color>
+    <color name="surface_dark">#353A40</color>
+    <color name="overlay_dark">#66000000</color>
+    <color name="gray_light">#BDBDBD</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Status and accents -->
+    <color name="pink">#FF4081</color>
+    <color name="error">#FF5252</color>
+    <color name="teal">#00BCD4</color>
+
+    <!-- Navigation drawer -->
+    <color name="nav_background">#253547</color>
+    <color name="nav_item">#C4C4C4</color>
+</resources>

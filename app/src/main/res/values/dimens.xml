@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="item_margin">5dp</dimen>
+    <dimen name="item_small_margin">2.5dp</dimen>
+    <dimen name="toolbar_height">80dp</dimen>
+    <dimen name="text_margin">16dp</dimen>
+    <dimen name="text_large">22sp</dimen>
+    <dimen name="back_button_margin">10dp</dimen>
+    <dimen name="fab_size">60dp</dimen>
+    <dimen name="text_medium">20sp</dimen>
+    <dimen name="text_small">18sp</dimen>
+    <dimen name="nav_header_height">160dp</dimen>
+</resources>
